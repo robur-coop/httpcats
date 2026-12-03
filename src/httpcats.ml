@@ -202,7 +202,7 @@ let prep_h2_headers cfg body =
   let hdr =
     match body with
     | Some (Some len) -> add hdr "content-length" (string_of_int len)
-    | Some None -> add hdr "transfer-encoding" "chunked"
+    | Some None -> hdr
     | None -> add hdr "content-length" "0"
   in
   let hdr = add hdr ":authority" authority in
