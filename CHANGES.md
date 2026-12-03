@@ -1,3 +1,8 @@
+# v0.3.5 (2026-12-03) Paris - France
+
+- Fix h2 protocol (don't add forbidden Transfer-Encoding header) (@dinosaure,
+  #77)
+
 # v0.3.4 (2026-11-09) Paris - France
 
 - Fix how we handle redirection and the Location field (@reynir, @dinosaure,
