@@ -31,3 +31,4 @@ build: [
 ]
 synopsis: "A simple HTTP client / server using h1, h2, and miou"
 available: [ arch != "x86_32" ]
+x-maintenance-intent: [ "(latest)" ]
